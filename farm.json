@@ -1,0 +1,820 @@
+{
+  "updated_at": "2026-12-19T16:18:14Z",
+  "build": "622cff49c7b5dc3d64cef9eb8273473f541aedd0",
+  "build_started_at": "2026-12-04T04:00:05Z",
+  "swarm": true,
+  "variants": [
+    {
+      "app": "lock-service",
+      "variant": "buggy",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 168472,
+      "by_invariant": {
+        "no-stale-write": 168472
+      },
+      "recent_finds": [
+        {
+          "seed": 6869989,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869969,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869921,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869867,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869844,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869828,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869802,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869732,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869716,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869689,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869678,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869673,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869602,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869558,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:17:33Z"
+        },
+        {
+          "seed": 6869477,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        },
+        {
+          "seed": 6869462,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        },
+        {
+          "seed": 6869454,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        },
+        {
+          "seed": 6869434,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        },
+        {
+          "seed": 6869416,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        },
+        {
+          "seed": 6869411,
+          "invariant": "no-stale-write",
+          "at": "2026-12-19T16:16:39Z"
+        }
+      ]
+    },
+    {
+      "app": "lock-service",
+      "variant": "fenced",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 0,
+      "by_invariant": {},
+      "recent_finds": []
+    },
+    {
+      "app": "raft-kv",
+      "variant": "correct",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 0,
+      "by_invariant": {},
+      "recent_finds": []
+    },
+    {
+      "app": "raft-kv",
+      "variant": "stale-reads",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 89382,
+      "by_invariant": {
+        "linearizability": 89382
+      },
+      "recent_finds": [
+        {
+          "seed": 6869994,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869911,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869874,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869872,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869845,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869750,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869720,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869663,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869510,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:54Z"
+        },
+        {
+          "seed": 6869488,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869393,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869127,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869125,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869114,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869103,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869099,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869089,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869053,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6869026,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:17:02Z"
+        },
+        {
+          "seed": 6868895,
+          "invariant": "linearizability",
+          "at": "2026-12-19T16:16:08Z"
+        }
+      ]
+    },
+    {
+      "app": "raft-kv",
+      "variant": "amnesia",
+      "seeds_searched": 3519000,
+      "next_seed": 3519000,
+      "failures": 185262,
+      "by_invariant": {
+        "leader-completeness": 180253,
+        "state-machine-safety": 2804,
+        "election-safety": 2200,
+        "log-matching": 5
+      },
+      "recent_finds": [
+        {
+          "seed": 3518994,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518961,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518947,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518933,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518932,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518927,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518889,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518887,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518880,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518865,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518838,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518833,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518831,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518821,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518789,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518785,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518764,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518757,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518755,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        },
+        {
+          "seed": 3518738,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T17:43:55Z"
+        }
+      ]
+    },
+    {
+      "app": "raft-kv",
+      "variant": "lying-fsync",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 64257,
+      "by_invariant": {
+        "leader-completeness": 63087,
+        "state-machine-safety": 748,
+        "election-safety": 419,
+        "log-matching": 3
+      },
+      "recent_finds": [
+        {
+          "seed": 6869602,
+          "invariant": "state-machine-safety",
+          "at": "2026-12-19T16:18:03Z"
+        },
+        {
+          "seed": 6869556,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:18:03Z"
+        },
+        {
+          "seed": 6869549,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:18:03Z"
+        },
+        {
+          "seed": 6869463,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:17:12Z"
+        },
+        {
+          "seed": 6869272,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:17:12Z"
+        },
+        {
+          "seed": 6868941,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:16:17Z"
+        },
+        {
+          "seed": 6868853,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:16:17Z"
+        },
+        {
+          "seed": 6868686,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:16:17Z"
+        },
+        {
+          "seed": 6868635,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:16:17Z"
+        },
+        {
+          "seed": 6868531,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:16:17Z"
+        },
+        {
+          "seed": 6868446,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868441,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868404,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868397,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868186,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868163,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868144,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868081,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6868016,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:15:20Z"
+        },
+        {
+          "seed": 6867946,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T16:14:24Z"
+        }
+      ]
+    },
+    {
+      "app": "raft-kv",
+      "variant": "figure-8",
+      "seeds_searched": 6870000,
+      "next_seed": 6870000,
+      "failures": 31,
+      "by_invariant": {
+        "leader-completeness": 29,
+        "state-machine-safety": 2
+      },
+      "recent_finds": [
+        {
+          "seed": 6829204,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T14:37:53Z"
+        },
+        {
+          "seed": 6600293,
+          "invariant": "leader-completeness",
+          "at": "2026-12-19T04:24:39Z"
+        },
+        {
+          "seed": 6206839,
+          "invariant": "leader-completeness",
+          "at": "2026-12-18T09:07:35Z"
+        },
+        {
+          "seed": 5504775,
+          "invariant": "leader-completeness",
+          "at": "2026-12-16T22:42:51Z"
+        },
+        {
+          "seed": 5221551,
+          "invariant": "leader-completeness",
+          "at": "2026-12-16T08:17:24Z"
+        },
+        {
+          "seed": 4210988,
+          "invariant": "state-machine-safety",
+          "at": "2026-12-14T04:45:39Z"
+        },
+        {
+          "seed": 3862246,
+          "invariant": "leader-completeness",
+          "at": "2026-12-13T11:06:46Z"
+        },
+        {
+          "seed": 3616280,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T22:41:08Z"
+        },
+        {
+          "seed": 3563273,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T20:03:11Z"
+        },
+        {
+          "seed": 3497673,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T16:31:13Z"
+        },
+        {
+          "seed": 3496979,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T16:26:06Z"
+        },
+        {
+          "seed": 3438860,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T13:06:40Z"
+        },
+        {
+          "seed": 3365220,
+          "invariant": "leader-completeness",
+          "at": "2026-12-12T08:47:14Z"
+        },
+        {
+          "seed": 3083732,
+          "invariant": "leader-completeness",
+          "at": "2026-12-11T16:48:11Z"
+        },
+        {
+          "seed": 3033965,
+          "invariant": "leader-completeness",
+          "at": "2026-12-11T14:02:18Z"
+        },
+        {
+          "seed": 2590657,
+          "invariant": "leader-completeness",
+          "at": "2026-12-10T11:54:19Z"
+        },
+        {
+          "seed": 2559528,
+          "invariant": "leader-completeness",
+          "at": "2026-12-10T10:06:57Z"
+        },
+        {
+          "seed": 2464782,
+          "invariant": "leader-completeness",
+          "at": "2026-12-10T04:43:49Z"
+        },
+        {
+          "seed": 2322402,
+          "invariant": "leader-completeness",
+          "at": "2026-12-09T20:24:43Z"
+        },
+        {
+          "seed": 1944093,
+          "invariant": "leader-completeness",
+          "at": "2026-12-08T23:46:22Z"
+        }
+      ]
+    },
+    {
+      "app": "raft-kv",
+      "variant": "rollback",
+      "seeds_searched": 450000,
+      "next_seed": 450000,
+      "failures": 28119,
+      "by_invariant": {
+        "leader-completeness": 26900,
+        "election-safety": 497,
+        "state-machine-safety": 721,
+        "log-matching": 1
+      },
+      "recent_finds": [
+        {
+          "seed": 449979,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449976,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449965,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449959,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449940,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449938,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449902,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449887,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449808,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449782,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449768,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449724,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449691,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449685,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449670,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449650,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449633,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449570,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449568,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        },
+        {
+          "seed": 449561,
+          "invariant": "leader-completeness",
+          "at": "2026-12-05T08:52:00Z"
+        }
+      ]
+    },
+    {
+      "app": "raft-kv",
+      "variant": "lease-reads",
+      "seeds_searched": 6869500,
+      "next_seed": 6869500,
+      "failures": 41,
+      "by_invariant": {
+        "linearizability": 41
+      },
+      "recent_finds": [
+        {
+          "seed": 6434147,
+          "invariant": "linearizability",
+          "at": "2026-12-18T20:12:59Z"
+        },
+        {
+          "seed": 5757832,
+          "invariant": "linearizability",
+          "at": "2026-12-17T11:17:36Z"
+        },
+        {
+          "seed": 5756986,
+          "invariant": "linearizability",
+          "at": "2026-12-17T11:14:58Z"
+        },
+        {
+          "seed": 5580507,
+          "invariant": "linearizability",
+          "at": "2026-12-17T02:33:17Z"
+        },
+        {
+          "seed": 5531247,
+          "invariant": "linearizability",
+          "at": "2026-12-17T00:11:15Z"
+        },
+        {
+          "seed": 5449973,
+          "invariant": "linearizability",
+          "at": "2026-12-16T20:00:55Z"
+        },
+        {
+          "seed": 5251913,
+          "invariant": "linearizability",
+          "at": "2026-12-16T09:53:59Z"
+        },
+        {
+          "seed": 4955766,
+          "invariant": "linearizability",
+          "at": "2026-12-15T18:31:58Z"
+        },
+        {
+          "seed": 4868376,
+          "invariant": "linearizability",
+          "at": "2026-12-15T14:01:42Z"
+        },
+        {
+          "seed": 4790384,
+          "invariant": "linearizability",
+          "at": "2026-12-15T09:57:06Z"
+        },
+        {
+          "seed": 4754534,
+          "invariant": "linearizability",
+          "at": "2026-12-15T08:03:48Z"
+        },
+        {
+          "seed": 4426757,
+          "invariant": "linearizability",
+          "at": "2026-12-14T15:16:06Z"
+        },
+        {
+          "seed": 4280495,
+          "invariant": "linearizability",
+          "at": "2026-12-14T08:02:05Z"
+        },
+        {
+          "seed": 4172667,
+          "invariant": "linearizability",
+          "at": "2026-12-14T03:12:51Z"
+        },
+        {
+          "seed": 4136555,
+          "invariant": "linearizability",
+          "at": "2026-12-14T01:26:15Z"
+        },
+        {
+          "seed": 3747751,
+          "invariant": "linearizability",
+          "at": "2026-12-13T05:17:48Z"
+        },
+        {
+          "seed": 3719932,
+          "invariant": "linearizability",
+          "at": "2026-12-13T03:48:09Z"
+        },
+        {
+          "seed": 3376570,
+          "invariant": "linearizability",
+          "at": "2026-12-12T09:30:54Z"
+        },
+        {
+          "seed": 3344993,
+          "invariant": "linearizability",
+          "at": "2026-12-12T07:34:48Z"
+        },
+        {
+          "seed": 3296605,
+          "invariant": "linearizability",
+          "at": "2026-12-12T04:50:25Z"
+        }
+      ]
+    }
+  ]
+}
